@@ -1,13 +1,15 @@
 ### General
 
-**Can i use _resticterm _on repository create with restic ?**  
-Yes, _resticterm _work on _restic _repository
+**Can i use _resticterm_ on repository create with _restic_ ?**  
+Yes, _resticterm_ work on _restic_ repository
 
-**Can i use only _resticterm _for backup ?**
+**Can i use only _resticterm_ for backup ?**
 Yes, he contain all functions for backup restore and manage backup
 
-**Is restiterm a backup software ?**
-Not really, is just an interface for restic who is the real backup software
+**Is _restiterm_ a backup software ?**
+Not really, is just an interface for _restic_ who is the real backup software
+
+
 
 
 
