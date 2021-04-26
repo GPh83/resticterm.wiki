@@ -1,9 +1,8 @@
 # Introduction 
-**resticterm** can be used for backup software or on existing repository for easy management.
+
+**resticterm** is a multi-platform UI for **restic** backup software. [https://restic.net](https://restic.net).  
+**resticterm** can be used as backup software or on existing repository for more easy management.  
 
 
 
-# FAQ
 
-**Can i use resticterm on repository create with restic ?**
-Yes, resticterm work on restic repository.
