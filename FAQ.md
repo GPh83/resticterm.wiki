@@ -4,7 +4,7 @@
 Yes, _resticterm_ works on _restic_ repository
 
 **Can I use only _resticterm_ for backup ?**  
-Yes, _resticterm_ contains all functions for backup restore and manage backup
+Yes, _resticterm_ contains all the functions for backup restore and manage backup
 
 **Is _restiterm_ a backup software ?**  
 Not really, _resticterm_ is just an interface for _restic_ which is the real backup software
