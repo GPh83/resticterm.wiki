@@ -1,6 +1,6 @@
 ### General
 
-**Can I use _resticterm_ on repository created with _restic_ ?**  
+**Can I use _resticterm_ on a repository created with _restic_ ?**  
 Yes, _resticterm_ works on _restic_ repository.
 
 **Can I use only _resticterm_ for backup ?**  
