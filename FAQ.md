@@ -23,7 +23,7 @@ No, _restic_ is included in the package.
 No, in order to use it you only need to extract the package and run _resticterm.exe_.
 
 **Is _resticterm_ running under Linux ?**  
-Yes, just run _resticterm.exe_.  
+Yes, chmod for executable and run _resticterm_.  
 Don't forget to make it executable with the chmod command.
 
 
